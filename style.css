@@ -1,0 +1,50 @@
+@font-face{font-family:Archivo;src:url(font/archivo.woff2) format("woff2");font-weight:400 900;font-stretch:100% 125%;font-display:swap}
+:root{--silver:#dcdce2;--ink:#0b0b10;--soft:#45454f;--live:#ff2d3f;--live-text:#b80f20;--pad:clamp(20px,5vw,80px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--silver);color:var(--ink);font:400 18px/1.6 Archivo,Arial,sans-serif}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--live);outline-offset:4px;border-radius:2px}
+h1,h2,.mark,.mail{font-stretch:125%;font-weight:900;letter-spacing:-.02em;line-height:1.02;text-wrap:balance}
+p{text-wrap:pretty;max-width:34em}
+.skip{position:absolute;left:-999px}.skip:focus{left:20px;top:10px;background:#fff;padding:8px 14px;z-index:2}
+
+.bar{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;justify-content:space-between;padding:22px var(--pad)}
+.mark{font-size:24px;text-decoration:none;letter-spacing:0}.mark i{font-style:normal;font-size:.68em;color:var(--soft);margin:0 .1em}.mark b{color:var(--live-text);font-weight:900}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px}nav a{text-decoration:none;font-weight:600;padding:8px 0}nav a:hover{text-decoration:underline}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;padding:clamp(32px,6vw,88px) var(--pad) clamp(48px,8vw,120px)}
+.hero h1{font-size:clamp(38px,5.6vw,86px)}
+.hero p{margin-top:28px;font-size:clamp(18px,1.6vw,22px);color:var(--soft);max-width:30em}
+.logo{width:100%;max-width:520px;justify-self:end}
+.dot{fill:var(--live)}.ring{fill:none;stroke:var(--live);stroke-width:5}.wave{fill:none;stroke:var(--live);stroke-width:4;opacity:0;transform-origin:20px 0}
+
+.work{display:grid;gap:clamp(28px,5vw,80px);padding:clamp(56px,8vw,120px) var(--pad);align-items:center}
+.work h2{font-size:clamp(40px,5vw,76px)}
+.lead{font-size:clamp(21px,2vw,27px);line-height:1.35;font-weight:600;margin:20px 0 18px}
+.status{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:18px}
+.status::before{content:"";flex:none;width:14px;height:14px;border-radius:50%;background:var(--live);box-shadow:0 0 0 4px #fff;margin-left:4px}
+
+.hoplet{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);background:#8fcdf8}
+.hoplet dl{display:flex;flex-wrap:wrap;gap:14px 36px;margin:28px 0}.hoplet dt{font-size:15px}.hoplet dd{margin:0;font-weight:700}
+.shots{display:grid;gap:18px}.shots img{border-radius:18px}
+.shots img+img{width:72%;justify-self:end}
+
+.preflight{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:#123a40;color:#f4f1e8}
+.preflight h2{font-size:clamp(38px,4.4vw,66px)}.preflight h2 span{display:block;font-size:.46em;font-weight:500;letter-spacing:0;margin-top:.4em;color:#cfe0dc}
+.preflight ul{padding:0;list-style:none;margin:26px 0;max-width:34em}
+.preflight li{padding:11px 0 11px 20px;border-left:5px solid;margin-bottom:8px}
+.preflight li:nth-child(1){border-color:#e5534b}.preflight li:nth-child(2){border-color:#f0a033}.preflight li:nth-child(3){border-color:#4e97ea}.preflight li:nth-child(4){border-color:#4db36b}
+.small{color:#cfe0dc;font-size:16px}
+.window{display:block}.window span{display:inline-block;margin-top:14px}
+.window img{border-radius:10px;width:100%;max-width:860px;box-shadow:0 24px 60px #0007}
+
+.contact{padding:clamp(64px,9vw,130px) var(--pad)}
+.contact h2{font-size:clamp(34px,4vw,58px);margin-bottom:16px}
+.mail{display:inline-block;margin-top:20px;font-size:clamp(22px,3.3vw,46px);text-decoration-thickness:3px;text-decoration-color:var(--live)}
+footer{padding:28px var(--pad) 48px;font-size:15px;color:var(--soft)}footer p{max-width:60em}footer p+p{margin-top:6px}
+
+@media(max-width:860px){.hero,.hoplet,.preflight{grid-template-columns:minmax(0,1fr)}.logo{max-width:230px;justify-self:start;order:-1}.shots img+img{width:100%}}
+@media(prefers-reduced-motion:no-preference){.wave{animation:live 3.2s ease-out infinite}@keyframes live{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(2.35);opacity:0}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
