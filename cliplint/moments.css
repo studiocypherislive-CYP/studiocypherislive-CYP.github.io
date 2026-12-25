@@ -16,3 +16,4 @@
 #marker{position:absolute;inset:0;cursor:crosshair;touch-action:none;background:rgba(16,37,46,.25)}#marker i{position:absolute;border:3px solid var(--mark)}
 @media(max-width:560px){.stackbox{grid-template-columns:minmax(0,1fr)}#look{max-width:270px}}
 .about{padding:clamp(36px,5vw,64px) var(--pad);background:var(--card)}.about p{margin-top:14px;max-width:70ch}
+.feedback input[type=text]{display:block;width:100%;margin-top:6px;min-height:46px;padding:8px 12px;font:400 17px Archivo,Arial,sans-serif;border:1px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink)}

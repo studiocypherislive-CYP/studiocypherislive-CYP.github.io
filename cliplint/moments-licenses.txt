@@ -1,7 +1,7 @@
 The moment finder uses:
 
 Mediabunny 1.66.8 (Mozilla Public License 2.0), unmodified. Source: https://github.com/Vanilagy/mediabunny
-MediaPipe Tasks Vision 0.10.21 and the MediaPipe selfie segmenter (landscape) model, by Google (Apache License 2.0)
+MediaPipe Tasks Vision 0.10.21 and the MediaPipe selfie segmenter model, by Google (Apache License 2.0)
 Archivo font (SIL Open Font License), see font/OFL.txt
 
 ===== Mediabunny =====
