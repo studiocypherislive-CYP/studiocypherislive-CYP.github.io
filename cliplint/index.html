@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClipLint: check your video before you post it</title>
+<meta name="description" content="Finds black frames, stray frames, silent gaps, wrong size and sound problems in your video before you post it. Runs in your browser. Your video is never uploaded.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to the checker</a>
+<header class="bar"><a class="mark" href="./">ClipLint</a><nav><a href="#checks">What it checks</a><a href="#price">Price</a><a href="#feedback">Feedback</a></nav></header>
+<main>
+<section id="app">
+  <div id="start" class="start">
+    <div class="words"><h1>Check your video before you post it</h1>
+    <p>ClipLint looks at every frame and listens to the sound. It finds black frames, leftover frames, silent gaps and the wrong size while you can still fix them.</p></div>
+    <div id="drop" class="drop">
+      <strong>Drop your finished video here</strong>
+      <div class="btns"><button id="pick" class="main">Choose video</button><button id="demo" class="plain">Try a broken sample</button></div>
+      <p>It stays on your device. Nothing is uploaded.</p>
+      <input id="file" type="file" accept="video/*,.mkv,.mov" multiple hidden>
+    </div>
+  </div>
+  <div id="work" class="work" hidden>
+    <div class="workbar"><div id="tabs" class="tabs" role="group" aria-label="Your videos"></div><button id="more" class="plain">Check another</button></div>
+    <div id="msg" class="msg" role="status" aria-live="polite"></div>
+    <div id="busy" class="busy" hidden><div class="track"><i id="fill"></i></div><span id="left"></span><button id="stop" class="plain">Stop</button></div>
+    <div id="result" class="result" hidden>
+      <div class="view">
+        <div id="screen" class="screen"><video id="video" controls playsinline preload="auto"></video><div id="zone" class="zone" hidden><i class="t"></i><i class="b"></i><i class="l"></i><i class="r"></i></div></div>
+        <div id="zonebar" class="zonebar"><span id="zl">Show app buttons area</span><div id="zones" role="group" aria-labelledby="zl"></div><p id="zonenote" hidden>Keep words and faces out of the shaded parts. Approximate: the apps change their layout and publish few exact numbers.</p></div>
+      </div>
+      <div class="report">
+        <div class="head"><h2 id="verdict"></h2><label>Made for <select id="target"><option value="vertical">Vertical short</option><option value="wide">Wide video</option><option value="any">Any shape</option></select></label></div>
+        <p id="facts" class="facts"></p>
+        <ul id="list" class="list"></ul>
+        <div class="btns"><button id="copy" class="plain">Copy report</button><button id="save" class="plain">Save report</button></div>
+      </div>
+      <div class="time"><canvas id="line" role="img" aria-label="Timeline with small pictures, sound level and marked problems"></canvas></div>
+    </div>
+  </div>
+</section>
+<section id="checks" class="checks">
+  <h2>What it checks</h2>
+  <dl>
+    <div><dt>Black frames</dt><dd>At the start, at the end and in tiny gaps between clips, down to one frame.</dd></div>
+    <div><dt>Stray frames</dt><dd>One to three leftover frames from another clip.</dd></div>
+    <div><dt>Stuck picture</dt><dd>Parts where the picture stops moving.</dd></div>
+    <div><dt>Missing sound</dt><dd>Silent gaps, a muted track, or sound on one side only.</dd></div>
+    <div><dt>Volume</dt><dd>Too quiet, too loud, or hitting the maximum.</dd></div>
+    <div><dt>Shape and length</dt><dd>9:16 or 16:9, small pictures, black bars, Shorts over 3 minutes.</dd></div>
+  </dl>
+  <p class="limit">Long videos work too. Checking one hour can take several minutes, and you can use other tabs while it runs. It does not read your captions, check music rights or judge your idea. Some findings are choices you made on purpose, so those are marked “Take a look”, not “Fix”.</p>
+</section>
+<section id="price" class="price">
+  <h2>Free while we test</h2>
+  <p>Everything on this page is free right now, with no account. If enough people find it useful, checking many videos at once and saving reports may become a one-time $19 purchase. Checking one video would stay free.</p>
+</section>
+<section id="feedback" class="feedback">
+  <div><h2>Tell us what it got wrong</h2><p>We change the app from what users tell us. Your answers open as an email that you send yourself, so you can see everything in it.</p></div>
+  <form id="fb">
+    <fieldset><legend>Did it find a real problem?</legend><label><input type="radio" name="real" value="Yes"> Yes</label><label><input type="radio" name="real" value="No, my video was fine"> No, my video was fine</label><label><input type="radio" name="real" value="It was wrong"> It was wrong</label></fieldset>
+    <fieldset><legend>Would you pay $19 once to check many videos and save reports?</legend><label><input type="radio" name="pay" value="Yes"> Yes</label><label><input type="radio" name="pay" value="Maybe"> Maybe</label><label><input type="radio" name="pay" value="No"> No</label></fieldset>
+    <label class="full">What should it do better?<textarea id="text" rows="4"></textarea></label>
+    <label id="withrow" hidden><input type="checkbox" id="with"> Add my last report (it includes the file name)</label>
+    <div class="btns"><button class="main" type="submit">Open email</button><button id="fbcopy" class="plain" type="button">Copy text</button></div>
+    <p id="fbmsg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><p>Made by <a href="https://studiocypherislive-cyp.github.io/">Studio CYPHERIsLIVE</a>. Questions: <a href="mailto:studiocypherislive@gmail.com">studiocypherislive@gmail.com</a></p><p>No cookies, no tracking. The page never sends your video anywhere. <a href="licenses.txt">Licences</a></p></footer>
+<script src="app.js"></script>
+</body>
+</html>
