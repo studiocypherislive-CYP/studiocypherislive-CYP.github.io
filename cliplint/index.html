@@ -18,13 +18,14 @@
     <p>ClipLint looks at every frame and listens to the sound. It finds black frames, leftover frames, silent gaps and the wrong size while you can still fix them.</p></div>
     <div id="drop" class="drop">
       <strong>Drop your finished video here</strong>
-      <div class="btns"><button id="pick" class="main">Choose video</button><button id="demo" class="plain">Try a broken sample</button></div>
+      <div class="btns"><button id="pick" class="main">Choose video</button><button id="onlysound" class="plain">Only save the sound</button><button id="demo" class="plain">Try a broken sample</button></div>
       <p>It stays on your device. Nothing is uploaded.</p>
-      <input id="file" type="file" accept="video/*,.mkv,.mov" multiple hidden>
+      <input id="file" type="file" accept="video/*,.mkv,.mov" multiple hidden><input id="soundfile" type="file" accept="video/*,.mkv,.mov" hidden>
     </div>
   </div>
   <div id="work" class="work" hidden>
     <div class="workbar"><div id="tabs" class="tabs" role="group" aria-label="Your videos"></div><button id="more" class="plain">Check another</button></div>
+    <div class="soundbar"><button id="sound" class="plain">Save the sound</button><button id="louder" class="plain">Save it louder</button><button id="checktoo" class="plain" hidden>Check this video too</button><span id="soundnote" role="status" aria-live="polite"></span></div>
     <div id="msg" class="msg" role="status" aria-live="polite"></div>
     <div id="busy" class="busy" hidden><div class="track"><i id="fill"></i></div><span id="left"></span><button id="stop" class="plain">Stop</button></div>
     <div id="result" class="result" hidden>
@@ -52,6 +53,8 @@
     <div><dt>Volume</dt><dd>Too quiet, too loud, or hitting the maximum.</dd></div>
     <div><dt>Shape and length</dt><dd>9:16 or 16:9, small pictures, black bars, Shorts over 3 minutes.</dd></div>
   </dl>
+  <h3>Save the sound of a video</h3>
+  <p>Takes the audio out as an M4A file, free and without uploading. “Save it louder” raises quiet recordings, together with their background noise. Only save sound you have the right to use.</p>
   <p class="limit">Long videos work too. Checking one hour can take several minutes, and you can use other tabs while it runs. It does not read your captions, check music rights or judge your idea. Some findings are choices you made on purpose, so those are marked “Take a look”, not “Fix”.</p>
 </section>
 <section id="price" class="price">

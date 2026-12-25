@@ -40,11 +40,13 @@ nav{display:flex;flex-wrap:wrap;gap:4px 26px}nav a{text-decoration:none;font-wei
 .window{display:block}.window span{display:inline-block;margin-top:14px}
 .window img{border-radius:10px;width:100%;max-width:860px;box-shadow:0 24px 60px #0007}
 
+.cliplint{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);background:#e4ecec}
+.go{display:inline-block;margin-top:22px;padding:13px 24px;border-radius:8px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none}.go:hover{text-decoration:underline}
 .contact{padding:clamp(64px,9vw,130px) var(--pad)}
 .contact h2{font-size:clamp(34px,4vw,58px);margin-bottom:16px}
 .mail{display:inline-block;margin-top:20px;font-size:clamp(22px,3.3vw,46px);text-decoration-thickness:3px;text-decoration-color:var(--live)}
 footer{padding:28px var(--pad) 48px;font-size:15px;color:var(--soft)}footer p{max-width:60em}footer p+p{margin-top:6px}
 
-@media(max-width:860px){.hero,.hoplet,.preflight{grid-template-columns:minmax(0,1fr)}.logo{max-width:230px;justify-self:start;order:-1}.shots img+img{width:100%}}
+@media(max-width:860px){.hero,.hoplet,.preflight,.cliplint{grid-template-columns:minmax(0,1fr)}.logo{max-width:230px;justify-self:start;order:-1}.shots img+img{width:100%}}
 @media(prefers-reduced-motion:no-preference){.wave{animation:live 3.2s ease-out infinite}@keyframes live{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(2.35);opacity:0}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
