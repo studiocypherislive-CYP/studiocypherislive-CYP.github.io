@@ -50,3 +50,5 @@ footer{padding:28px var(--pad) 48px;font-size:15px;color:var(--soft)}footer p{ma
 @media(max-width:860px){.hero,.hoplet,.preflight,.cliplint{grid-template-columns:minmax(0,1fr)}.logo{max-width:230px;justify-self:start;order:-1}.shots img+img{width:100%}}
 @media(prefers-reduced-motion:no-preference){.wave{animation:live 3.2s ease-out infinite}@keyframes live{0%{transform:scale(1);opacity:.7}70%,100%{transform:scale(2.35);opacity:0}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.foot{display:flex;flex-wrap:wrap;gap:6px 24px;margin-bottom:14px;font-weight:600;color:var(--ink)}.foot a{padding:6px 0}
+.lost{padding:clamp(48px,10vw,140px) var(--pad)}.lost h1{font-size:clamp(38px,5.6vw,80px)}.lost p{margin-top:20px;font-size:20px}

@@ -831,6 +831,6 @@ Would pay $19 once: ${r("pay")}
 What should be better:
 ${V("text").value.trim()||"-"}
 
-Version 0.4.0, ${navigator.userAgent}`+(V("with").checked&&e?.state==="done"?`
+Version 0.4.1, ${navigator.userAgent}`+(V("with").checked&&e?.state==="done"?`
 
 ${io(e)}`:"")}V("fb").onsubmit=r=>{r.preventDefault(),location.href=`mailto:${Ml}?subject=${encodeURIComponent("ClipLint feedback")}&body=${encodeURIComponent(Wl())}`,V("fbmsg").textContent=`If no email opened, use \u201CCopy text\u201D and send it to ${Ml}.`};V("fbcopy").onclick=r=>ql(Wl(),r.currentTarget);})();

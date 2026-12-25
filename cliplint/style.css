@@ -49,3 +49,4 @@ footer{padding:32px var(--pad) 44px;font-size:15px;color:var(--soft)}footer a{di
 @media(max-width:820px){.pics{gap:5px}.pics canvas{height:84px}}
 .list li.more{display:block}#left{flex:none;min-width:11em;font-variant-numeric:tabular-nums}@media(max-width:820px){.busy{flex-wrap:wrap}.track{flex-basis:100%}}
 .soundbar{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:-4px 0 18px 4px}.soundbar span{flex:1 1 240px}button:disabled{opacity:.5;cursor:default}h3{font-size:21px;font-weight:800;margin:8px 0 4px}.limit{margin-top:18px}
+.home::before{content:"\2190";margin-right:.4em}.foot{display:flex;flex-wrap:wrap;gap:4px 22px;margin-bottom:10px;font-weight:600;color:var(--ink)}
