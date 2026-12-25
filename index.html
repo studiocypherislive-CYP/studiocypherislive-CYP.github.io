@@ -12,26 +12,53 @@
 <meta property="og:image" content="https://studiocypherislive-cyp.github.io/img/share.png">
 <link rel="canonical" href="https://studiocypherislive-cyp.github.io/">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=3">
+<script src="theme.js?v=1"></script>
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
-<a class="skip" href="#work">Skip to our work</a>
+<a class="skip" href="#tools">Skip to the tools</a>
 <header class="bar">
   <a class="mark" href="./" aria-label="Studio CYPHERIsLIVE, home">CYPHER<i>Is</i><b>LIVE</b></a>
-  <nav><a href="#hoplet">Hoplet</a><a href="#preflight">Release Preflight</a><a href="cliplint/">ClipLint</a><a href="#contact">Contact</a></nav>
+  <nav><a href="#tools">Tools</a><a href="#hoplet">Hoplet game</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main>
 <section class="hero">
   <div class="words">
     <h1>Small games, and tools for people who make them.</h1>
-    <p>Studio CYPHERIsLIVE is an independent studio. We make mobile games in Unity, and we turn the problems we hit along the way into tools for other developers.</p>
+    <p>Studio CYPHERIsLIVE is an independent studio. We make mobile games in Unity, and we turn the problems we hit along the way into tools for other creators and developers.</p>
+    <p><a class="go" href="#tools">See the tools</a></p>
   </div>
   <svg class="logo" viewBox="-262 -262 460 524" role="img" aria-label="Studio logo: a letter C around a red live dot">
     <path d="M150 -160 A215 215 0 1 0 150 160" fill="none" stroke="currentColor" stroke-width="58"/>
     <circle class="wave" cx="20" cy="0" r="62"/><circle class="ring" cx="20" cy="0" r="104"/>
     <circle class="dot" cx="20" cy="0" r="62"/><circle cx="4" cy="-18" r="16" fill="#ffd0d4"/>
   </svg>
+</section>
+
+<section id="tools" class="tools">
+  <h2>Tools</h2>
+  <p>What do you want to do?</p>
+  <article class="tool">
+    <svg viewBox="0 0 150 84" aria-hidden="true"><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M8 36v12M20 30v24M32 37v10M116 34v16M128 28v28M140 37v10"/></g><rect x="45" y="6" width="58" height="72" rx="8" fill="none" stroke="var(--live)" stroke-width="5"/><g stroke="var(--live)" stroke-width="5" stroke-linecap="round"><path d="M58 28v28M69 18v48M80 24v36M91 32v20"/></g></svg>
+    <div><h3>Cut the best clips from a long gameplay recording</h3><p>Finds loud and fast moments, then saves them wide, vertical, or with your face on top and a title.</p><p class="name">Moment finder. Free test, runs in your browser.</p></div>
+    <a class="go" href="cliplint/moments.html">Find moments</a>
+  </article>
+  <article class="tool" id="cliplint">
+    <svg viewBox="0 0 150 84" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="5"><rect x="4" y="16" width="40" height="52" rx="5"/><rect x="106" y="16" width="40" height="52" rx="5"/></g><rect x="55" y="16" width="40" height="52" rx="5" fill="#000" stroke="var(--live)" stroke-width="5"/></svg>
+    <div><h3>Check a finished video for mistakes</h3><p>Finds black frames, leftover frames, silent gaps and the wrong size before you post it.</p><p class="name">ClipLint. Free test, runs in your browser.</p></div>
+    <a class="go" href="cliplint/">Check a video</a>
+  </article>
+  <article class="tool">
+    <svg viewBox="0 0 150 84" aria-hidden="true"><rect x="4" y="14" width="62" height="56" rx="6" fill="none" stroke="currentColor" stroke-width="5"/><path d="M28 30v24l19-12z" fill="currentColor"/><path d="M76 42h14m-6-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g stroke="var(--live)" stroke-width="5" stroke-linecap="round"><path d="M104 34v16M116 22v40M128 30v24M140 36v12"/></g></svg>
+    <div><h3>Save only the sound of a video</h3><p>Takes the audio out as a file, and can make quiet recordings louder. Press “Only save the sound” on the page.</p><p class="name">Part of ClipLint. Free, runs in your browser.</p></div>
+    <a class="go" href="cliplint/">Save the sound</a>
+  </article>
+  <article class="tool">
+    <svg viewBox="0 0 150 84" aria-hidden="true"><path d="M75 6 36 24v36l39 18 39-18V24zM36 24l39 18 39-18M75 42v36" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/><circle cx="114" cy="62" r="17" fill="var(--live)"/><path d="m106 62 6 6 10-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <div><h3>Check a Unity Android build before upload</h3><p>Finds what blocks your Google Play upload, and the plugin behind it.</p><p class="name">Release Preflight. For Unity developers, not out yet.</p></div>
+    <a class="go" href="#preflight">Read about it</a>
+  </article>
 </section>
 
 <div id="work">
@@ -66,17 +93,6 @@
   </div>
   <a class="window" href="img/preflight-window.webp"><img src="img/preflight-window.webp" width="860" height="900" loading="lazy" alt="The Release Preflight window listing two blockers, four permissions to review and the checks that passed"><span>Open full size</span></a>
 </article>
-
-<article id="cliplint" class="work cliplint">
-  <div class="text">
-    <p class="status">Free online test</p>
-    <h2>ClipLint</h2>
-    <p class="lead">Check your video before you post it.</p>
-    <p>ClipLint looks at every frame and finds black frames, leftover frames and missing sound. It can also save the sound of a video. It runs in your browser, so your video is never uploaded.</p>
-    <p><a class="go" href="cliplint/">Open ClipLint</a></p>
-  </div>
-  <a class="window" href="cliplint/"><img src="img/cliplint.webp" width="1366" height="800" loading="lazy" alt="A ClipLint report showing the frames before, during and after a leftover picture"></a>
-</article>
 </div>
 
 <section id="contact" class="contact">
@@ -87,7 +103,7 @@
 </main>
 
 <footer>
-  <p class="foot"><a href="#hoplet">Hoplet</a><a href="#preflight">Release Preflight</a><a href="cliplint/">ClipLint</a><a href="https://cypherslive.blogspot.com/p/hoplet-privacy-policy.html">Hoplet privacy policy</a><a href="#">Back to top</a></p>
+  <p class="foot"><a href="cliplint/moments.html">Moment finder</a><a href="cliplint/">ClipLint</a><a href="#preflight">Release Preflight</a><a href="#hoplet">Hoplet</a><a href="https://cypherslive.blogspot.com/p/hoplet-privacy-policy.html">Hoplet privacy policy</a><a href="#">Back to top</a></p>
   <p>© 2026 Studio CYPHERIsLIVE</p>
   <p>Android and Google Play are trademarks of Google LLC. Unity is a trademark of Unity Technologies. This studio is not affiliated with either company.</p>
 </footer>
